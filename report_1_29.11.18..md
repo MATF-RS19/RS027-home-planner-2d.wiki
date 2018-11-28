@@ -9,3 +9,9 @@ Almost everything that was created today was made just to be a good base for the
 
 ## Plan for the next week:
 * Make additional windows for each option provided in main menu
+
+***
+
+### First week screenshot
+![screenshot_report_1](https://user-images.githubusercontent.com/33751894/49189637-7a164780-f36f-11e8-9980-d0abaded35f2.png)
+_**This window asks the user to choose an option before proceeding to the next step.**_
