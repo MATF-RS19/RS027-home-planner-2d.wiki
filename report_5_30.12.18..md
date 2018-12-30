@@ -9,7 +9,6 @@
 * Every icon in catalog and scene is resized proportionally
 
 # Plan for the next week:
-* Create room labels
 * Create walls
 
 ***
